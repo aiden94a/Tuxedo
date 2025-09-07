@@ -1,0 +1,1 @@
+window.ALL_CRATES = ["aggregator","amoeba","derive_no_bound","kitties","money","node_template","parachain_piece","parachain_template_node","poe","runtime_upgrade","timestamp","tuxedo_core","tuxedo_parachain_core","tuxedo_parachain_runtime","tuxedo_parachainify","tuxedo_template_runtime","tuxedo_template_wallet"];

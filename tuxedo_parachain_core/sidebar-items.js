@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["MockRelayParentNumberStorage","RelayParentNumberStorage"],"macro":["parachainify"],"struct":["ParachainInherentDataUtxo"],"trait":["GetRelayParentNumberStorage","ParachainConstraintChecker","ParachainExecutiveExtension","SetRelayParentNumberStorage"]};
